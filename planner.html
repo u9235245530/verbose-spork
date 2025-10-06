@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Planner | MindTrack — Focus, Habits & Productivity Dashboard</title>
+  <meta name="description" content="Focus, habits, and productivity resources to stay consistent."/>
+  <link rel="preload" href="style.css" as="style">
+  <link rel="stylesheet" href="style.css"/>
+  <script defer src="script.js"></script>
+</head>
+<body class="theme-auto">
+<header class="site-header">
+  <div class="container row space-between align-center">
+    <a class="logo" href="index.html">MindTrack</a>
+    <nav id="nav" class="nav">
+      <button class="nav-toggle" onclick="toggleMenu()" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="guides.html">Guides</a></li>
+        <li><a href="planner.html">Planner</a></li>
+        <li><a href="routines.html">Routines</a></li>
+        <li><a href="checklist.html">Checklist</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="actions"><button id="themeBtn" class="btn ghost" onclick="toggleTheme()">🌓</button></div>
+  </div>
+</header>
+<main class="container">
+<section class="prose">
+  <h1>Planner</h1>
+  <p>Plan your top 3 tasks and focus sessions for today:</p>
+  <form class="card form" onsubmit="return false">
+    <label>Task 1 <input type="text" /></label>
+    <label>Task 2 <input type="text" /></label>
+    <label>Task 3 <input type="text" /></label>
+    <button class="btn" type="button">Save</button>
+  </form>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container row space-between align-center">
+    <p class="muted small">© 2025 MindTrack. All rights reserved.</p>
+    <p class="muted small"><a href="privacy.html">Privacy</a></p>
+  </div>
+</footer>
+</body>
+</html>
